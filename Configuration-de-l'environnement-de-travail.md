@@ -1,7 +1,7 @@
 ## git version 2.50.1.windows.1
 [Lien pour l'installation](https://git-scm.com/downloads)
 
-ISSUE : La versin 2.51.0 est annoncée mais uniquement la version 2.50.1 est présente
+ISSUE : La version 2.51.0 est annoncée mais uniquement la version 2.50.1 est présente
 
 ## node.js version v22.18.0
 [Lien pour l'installation](https://nodejs.org/fr/download)
