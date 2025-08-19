@@ -6,11 +6,17 @@ ISSUE : La version 2.51.0 est annoncée mais uniquement la version 2.50.1 est pr
 ## node.js version v22.18.0
 [Lien pour l'installation](https://nodejs.org/fr/download)
 
+Afin d'en vérifier la version dans l'invite de commande, : node -v
+
 ## npm version 11.5.2
 (S'installe automatiquement avec Node.JS)
 
 ## IDE (WebStorm)
 [Lien pour l'installation](https://www.jetbrains.com/webstorm/download/?section=windows)
 
-## Vérification
-<img width="910" height="350" alt="image" src="https://github.com/user-attachments/assets/12a2574e-c276-4450-97e6-0225d9690a27" />
+## Vérification dans l'invite de commande
+### git
+### node
+### npm
+### Webstorm
+
