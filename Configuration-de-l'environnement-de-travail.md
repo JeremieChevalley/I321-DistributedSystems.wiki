@@ -1,12 +1,12 @@
-## git version 2.50.1.windows.1
+## Dernière version stable de Git
 [Lien pour l'installation](https://git-scm.com/downloads)
 
-## node.js version v22.18.0
+## Dernière version stable de Node.js
 [Lien pour l'installation](https://nodejs.org/fr/download)
 
 Afin d'en vérifier la version dans l'invite de commande, : node -v
 
-## npm version 11.5.2
+## Dernière version stable de Node Packet Manager (npm)
 (S'installe automatiquement avec Node.JS)
 
 ## IDE (WebStorm)
@@ -14,7 +14,7 @@ Afin d'en vérifier la version dans l'invite de commande, : node -v
 
 Afin d'utiliser cet IDE dans notre cas nous pouvons alors demander une license à but éducationelle sur le site lui même de JetBrains
 
-## Vérification dans l'invite de commande
+## Vérification dans l'invite de commande (Les LTS à la création de ce dépot)
 ### git
 cmd : "git -v"
 
