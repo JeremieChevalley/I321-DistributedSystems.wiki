@@ -16,10 +16,19 @@ Afin d'en vérifier la version dans l'invite de commande, : node -v
 
 ## Vérification dans l'invite de commande
 ### git
-<img width="66" height="22" alt="image" src="https://github.com/user-attachments/assets/3c93f353-25f1-48b9-a846-7fb5ee7c739d" />
-<img width="260" height="27" alt="image" src="https://github.com/user-attachments/assets/532abe95-07c1-4c3d-ba62-4110a42d55fb" />
+cmd : "git -v"
+<img width="254" height="19" alt="image" src="https://github.com/user-attachments/assets/9e052594-e54b-4928-932b-5616272dbe1c" />
 
 ### node
+cmd : "node -v"
+<img width="80" height="17" alt="image" src="https://github.com/user-attachments/assets/fbd30cd5-11ca-4fd5-aaaf-35a2872156b9" />
+
 ### npm
+cmd : "npm -v"
+<img width="65" height="16" alt="image" src="https://github.com/user-attachments/assets/aa8ae6ca-0bcc-445c-bfbc-44859d7703f7" />
+
 ### Webstorm
+cmd : "webstorm --version"
+<img width="212" height="37" alt="image" src="https://github.com/user-attachments/assets/73f096a6-c9b1-41a9-b101-f911527ea008" />
+
 
