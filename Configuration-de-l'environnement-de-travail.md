@@ -11,4 +11,4 @@
 [Lien pour l'installation](https://www.jetbrains.com/webstorm/download/?section=windows)
 
 ## Vérification
-<img width="448" height="218" alt="image" src="https://github.com/user-attachments/assets/c58e5a2c-26a7-4811-8bf8-9238f0b3631e" />
+<img width="910" height="350" alt="image" src="https://github.com/user-attachments/assets/12a2574e-c276-4450-97e6-0225d9690a27" />
