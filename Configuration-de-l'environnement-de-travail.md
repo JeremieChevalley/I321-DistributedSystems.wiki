@@ -7,7 +7,7 @@
 ## npm version 11.5.2
 (S'installe automatiquement avec Node.JS)
 
-## IDE (Webstorm)
+## IDE (WebStorm)
 [Lien pour l'installation](https://www.jetbrains.com/webstorm/download/?section=windows)
 
 ## Vérification
