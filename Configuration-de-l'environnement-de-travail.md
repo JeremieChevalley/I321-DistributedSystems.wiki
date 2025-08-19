@@ -19,6 +19,7 @@ Afin d'utiliser cet IDE dans notre cas nous pouvons alors demander une license Ã
 ## VÃ©rification dans l'invite de commande
 ### git
 cmd : "git -v"
+
 <img width="254" height="19" alt="image" src="https://github.com/user-attachments/assets/9e052594-e54b-4928-932b-5616272dbe1c" />
 
 ### node
