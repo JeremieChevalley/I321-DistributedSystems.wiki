@@ -6,7 +6,7 @@
 
 Afin d'en vérifier la version dans l'invite de commande, : node -v
 
-## Dernière version stable de Node Packet Manager (npm)
+## Dernière version stable de Node Package Manager (npm)
 (S'installe automatiquement avec Node.JS)
 
 ## IDE (WebStorm)
