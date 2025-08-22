@@ -12,7 +12,7 @@ Afin d'en vérifier la version dans l'invite de commande, : node -v
 ## IDE (WebStorm)
 [Lien pour l'installation](https://www.jetbrains.com/webstorm/download/?section=windows)
 
-Afin d'utiliser cet IDE dans notre cas nous pouvons alors demander une license à but éducationelle sur le site lui même de JetBrains
+Afin d'utiliser cet IDE dans notre cas nous pouvons alors demander une license à but éducationel sur le site lui même de JetBrains
 
 ## Vérification dans l'invite de commande (Les LTS à la création de ce dépot)
 ### git
