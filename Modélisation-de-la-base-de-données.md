@@ -1,5 +1,6 @@
 # MCD
-<img width="478" height="513" alt="MCD-BackendPizza" src="https://github.com/user-attachments/assets/21497925-0726-4cdb-b683-5fac90e8efe0" />
+<img width="442" height="513" alt="MCD" src="https://github.com/user-attachments/assets/03f2c8f2-43c4-46b0-91b4-2b19664cbdee" />
 
 # MLD
-<img width="799" height="463" alt="MLD-BackendPizza" src="https://github.com/user-attachments/assets/efa146a9-f753-4f3e-87e2-801d540a4ba0" />
+<img width="801" height="480" alt="MLD" src="https://github.com/user-attachments/assets/70df10d3-c3ba-49da-bb77-8c12b920458c" />
+
